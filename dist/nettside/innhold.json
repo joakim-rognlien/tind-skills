@@ -1,6 +1,6 @@
 {
-  "bygget": "2026-11-17",
-  "antall": 13,
+  "bygget": "2026-11-29",
+  "antall": 14,
   "plattformer": [
     {
       "id": "claude-cowork",
@@ -656,6 +656,58 @@
         "claude-cowork": "claude-cowork/onboarding-plan-mal.zip",
         "copilot-cowork": "copilot-cowork/onboarding-plan-mal.md",
         "chatgpt-work": "chatgpt-work/onboarding-plan-mal.md"
+      }
+    },
+    {
+      "slug": "investeringsforslag",
+      "navn": "Investeringsforslaget som tåler spørsmål",
+      "kategori": "Økonomi og administrasjon",
+      "tilgang": "e-post",
+      "oppsummering": "Finner antakelsene som bærer kalkylen i et investeringsforslag, viser hva som skjer hvis de bommer, og lister spørsmålene ledelsen eller styret kommer til å stille.",
+      "versjon": "1.0",
+      "sist_testet": "2026-11-29",
+      "beste_paa": [
+        "claude-cowork",
+        "copilot-cowork",
+        "chatgpt-work"
+      ],
+      "sidetittel": "Test investeringsforslaget før ledelsen gjør det",
+      "sokeord": "vurdere investering",
+      "sporsmal_h2": "Hvordan vurderer jeg et investeringsforslag før det legges fram?",
+      "side": {
+        "tittel": "Test investeringsforslaget før ledelsen gjør det | Gratis AI-skill fra Tind Studio",
+        "metabeskrivelse": "Finner antakelsene som bærer kalkylen i et investeringsforslag, viser hva som skjer hvis de bommer, og lister spørsmålene ledelsen eller styret kommer til ",
+        "ingress": "Nesten alle investeringsforslag ser bra ut i regnearket. Det er antakelsene bak som avgjør: hvor mye tid maskinen faktisk sparer, når besparelsen starter, og hvilke kostnader som ikke er med. Det er også der ledelsen og styret stiller spørsmålene.",
+        "hva_du_far": "Nesten alle investeringsforslag ser bra ut i regnearket. Det er antakelsene bak som avgjør: hvor mye tid maskinen faktisk sparer, når besparelsen starter, og hvilke kostnader som ikke er med. Det er også der ledelsen og styret stiller spørsmålene.\n\nDenne skillen leser forslaget og kalkylen, finner de tre til fem antakelsene som bærer resultatet, og viser hva som skjer med lønnsomheten hvis de bommer. Den lister kostnadene som ofte mangler, og skriver spørsmålene du må ha svar på.\n\nDen sier ikke om dere bør investere. Den sier hvor forslaget er sterkt, og hvor det er sårbart.",
+        "slik_bruker_du_den": "Lim inn forslaget og kalkylen, gjerne regnearket rett fra Excel. Ta med tilbudet fra leverandøren hvis du har det.\n\nGå gjennom bolken «Før du legger det fram». Er du den som skal godkjenne, bruk spørsmålene direkte mot den som har laget forslaget.",
+        "sporsmalene_den_stiller": "**Må besvares før du leverer noe:**\n\n1. Er beløpene i kroner, tusen kroner eller millioner, er de med eller uten mva, og kan dere trekke fra mva på dette kjøpet? Sjekk overskrift og kolonnetitler. (styrer hvert beløp og hver beregning. En besparelse på 300 i året er noe helt annet enn 300 000, og får dere ikke fradrag, er mva en del av kostnaden)\n2. Hva er din rolle: har du laget eller skal du legge fram forslaget, eller skal du vurdere eller godkjenne et forslag fra andre? (styrer hele siste del. Legger du fram, får du spørsmålene du må tåle. Vurderer du, får du spørsmålene du bør stille)\n3. Hva er alternativet hvis dere ikke gjør investeringen: fortsette som i dag, en billigere løsning, eller noe annet? (styrer hva gevinsten måles mot. En besparelse mot «som i dag» kan være null mot den billigere løsningen)\n\n**Nyttig, men ikke påkrevd:**\n\n4. Har dere et krav til tilbakebetalingstid eller avkastning? (styrer om jeg kan si om forslaget når kravet, eller bare viser tallene)\n5. Hvor lenge regner dere med å bruke det dere kjøper? (styrer hvor mange år gevinsten regnes over)\n6. Hvem skal forslaget legges fram for? (styrer hvilke spørsmål som kommer først)",
+        "eksempel_input": "Fra forslaget, limt rett inn fra Excel:\n\nNy pakkemaskin, forslag fra lagersjef\nPris maskin                     640\nInstallasjon                     45\nSpart tid per dag (timer)         6\nTimekost inkl. sosiale           520\nArbeidsdager per år              230\nÅrlig besparelse                 718\nTilbakebetaling                  ca. 1 år\n\nKommentar: \"Tallene på spart tid er fra leverandørens demo.\"",
+        "vanlige_sporsmal": [
+          {
+            "sporsmal": "Hvorfor sier den ikke om vi bør investere?",
+            "svar": "Fordi kalkylen sjelden er hele saken. Strategi, kapasitet, finansiering og risiko spiller inn, og det vet du mer om enn den gjør. Den gjør jobben det er lettest å hoppe over: å finne ut hvor kalkylen er svak før noen andre gjør det."
+          },
+          {
+            "sporsmal": "Hvorfor regner den med 20 prosent?",
+            "svar": "Fordi det er et rundt tall som er stort nok til å vise om resultatet tåler et avvik. Det er ikke en fasit for hvor mye anslag bommer."
+          },
+          {
+            "sporsmal": "Fungerer den på innkjøp som ikke er maskiner, som et nytt IT-system?",
+            "svar": "Ja. Antakelsene er andre (brukere, tid spart per bruker, hvor fort det tas i bruk), men metoden er den samme. Det er ofte der kostnadene som mangler, betyr mest."
+          }
+        ],
+        "slik_ser_resultatet_ut": "    GRUNNLAG\n    Investering: / Enhet og mva: / Måles mot: / Periode:\n\n    ANTAKELSENE SOM BÆRER KALKYLEN\n    1. [antakelse]: [tall] · Kilde: [dokumentert/anslag/ikke begrunnet]\n       Hvorfor den betyr mye: [én setning]\n\n    HVIS DE BOMMER\n    - [antakelse] 20 % svakere: [regnestykke] = [resultat]\n    - Gevinst seks måneder senere: [regnestykke] = [resultat]\n\n    DET SOM IKKE ER MED I KALKYLEN\n    - [kostnad]: må hentes inn\n\n    SPØRSMÅLENE DU MÅ TÅLE / SPØRSMÅLENE DU BØR STILLE\n    1. [spørsmål] · Et godt svar: [...]\n\n    FØR DU LEGGER DET FRAM / FØR DU GODKJENNER\n    [maks fem setninger om hva forslaget tåler og ikke tåler]",
+        "det_den_ikke_gjor": "Den anbefaler ikke om dere skal investere. Det er en beslutning som avhenger av mer enn kalkylen.\n\nDen henter ikke markedspriser, renter eller bransjetall, og den finner ikke på kostnader som mangler. Den sier at de mangler.\n\nDen er ikke en revisjon av regnearket. Den sjekker antakelsene og regner på de viktigste, men den går ikke gjennom hver formel. Sjekk regnestykkene i svaret før du bruker dem videre."
+      },
+      "startprompt": {
+        "claude-cowork": "Her er et investeringsforslag med kalkyle. Finn svakhetene før vi legger det fram.",
+        "copilot-cowork": "Bruk skillen ‹Investeringsforslaget som tåler spørsmål›. Her er et investeringsforslag med kalkyle. Finn svakhetene før vi legger det fram.",
+        "chatgpt-work": "Her er et investeringsforslag med kalkyle. Finn svakhetene før vi legger det fram."
+      },
+      "nedlasting": {
+        "claude-cowork": "claude-cowork/investeringsforslag.zip",
+        "copilot-cowork": "copilot-cowork/investeringsforslag.md",
+        "chatgpt-work": "chatgpt-work/investeringsforslag.md"
       }
     }
   ]
