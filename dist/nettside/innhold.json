@@ -1,6 +1,6 @@
 {
-  "bygget": "2026-11-29",
-  "antall": 14,
+  "bygget": "2026-12-09",
+  "antall": 15,
   "plattformer": [
     {
       "id": "claude-cowork",
@@ -708,6 +708,58 @@
         "claude-cowork": "claude-cowork/investeringsforslag.zip",
         "copilot-cowork": "copilot-cowork/investeringsforslag.md",
         "chatgpt-work": "chatgpt-work/investeringsforslag.md"
+      }
+    },
+    {
+      "slug": "kampanjebrief",
+      "navn": "Kampanjebriefen på én side",
+      "kategori": "Marked og innhold",
+      "tilgang": "e-post",
+      "oppsummering": "Gjør et vagt ønske om en kampanje til en brief på én side med mål, målgruppe, budskap, kanaler, budsjett og måling, og sier hva som må avklares før noen setter i gang.",
+      "versjon": "1.0",
+      "sist_testet": "2026-12-09",
+      "beste_paa": [
+        "claude-cowork",
+        "copilot-cowork",
+        "chatgpt-work"
+      ],
+      "sidetittel": "Kampanjebrief på én side før du setter i gang",
+      "sokeord": "kampanjebrief mal",
+      "sporsmal_h2": "Hvordan skriver jeg en god kampanjebrief?",
+      "side": {
+        "tittel": "Kampanjebrief på én side før du setter i gang | Gratis AI-skill fra Tind Studio",
+        "metabeskrivelse": "Gjør et vagt ønske om en kampanje til en brief på én side med mål, målgruppe, budskap, kanaler, budsjett og måling, og sier hva som må avklares før noen se",
+        "ingress": "De fleste kampanjer starter med en setning som «vi må gjøre noe før sommeren». Så lager noen annonser, pengene brukes, og etterpå kan ingen si om det virket, fordi ingen skrev ned hva som skulle skje.",
+        "hva_du_far": "De fleste kampanjer starter med en setning som «vi må gjøre noe før sommeren». Så lager noen annonser, pengene brukes, og etterpå kan ingen si om det virket, fordi ingen skrev ned hva som skulle skje.\n\nDenne skillen gjør ønsket ditt om til en brief på én side: hva folk skal gjøre, hvem de er, hva dere faktisk tilbyr dem, hvor dere når dem, hva det får koste, og hvilket tall som viser om det virket. Briefen kan du gi til et byrå, en kollega eller deg selv.\n\nDen skriver bare det som er sant om dere. Det dere ikke har bestemt ennå, står under «Må avklares», ikke fylt inn med noe som høres bra ut.",
+        "slik_bruker_du_den": "Skriv det du har: hva dere vil selge eller få folk til, hvem det er for, budsjettet og når det skal skje. Ta gjerne med en tidligere kampanje, en e-post fra sjefen eller notater fra et møte.\n\nLes «Må avklares» først. Er den lang, er ikke kampanjen klar til å settes i gang, og det er bedre å vite nå enn etter at pengene er brukt.",
+        "sporsmalene_den_stiller": "**Må besvares før du leverer noe:**\n\n1. Hva skal folk gjøre etter å ha sett kampanjen, og hvilket tall viser at det virket? For eksempel antall bestillinger, påmeldinger, timer booket eller salg av ett produkt. (styrer mål og måling. «Mer synlighet» gir en kampanje ingen kan si om virket)\n2. Hvem skal kampanjen nå, og hva er det konkrete dere tilbyr dem: produkt eller tjeneste, pris, frist eller fordel? Bare det som er sant og dere kan stå for. (styrer budskapet. Uten noe konkret å si, blir budskapet ord jeg finner på, og det skal jeg ikke)\n3. Hva er rammene: budsjett (og om det dekker produksjon og om det er med eller uten mva), periode, og hvem som skal lage og kjøre kampanjen? (styrer kanalvalg og omfang. 20 000 kroner over to uker er en annen kampanje enn 200 000 over tre måneder)\n\n**Nyttig, men ikke påkrevd:**\n\n4. Hvilke kanaler bruker dere i dag, og hva har virket før? (styrer kanalforslagene. Uten svar foreslår jeg ut fra målgruppen og budsjettet alene, og sier det)\n5. Hvem godkjenner kampanjen før den går ut? (styrer hvem briefen må overbevise, og hvem som står under godkjenning)",
+        "eksempel_input": "E-post fra daglig leder:\n\n\"Vi må få fart på salget av terrassebord før sesongen. Kan du sette opp noe sammen med byrået? Vi har kanskje 40-50 tusen. Husk at vi har nye åpningstider fra mars.\"\n\nDet jeg vet fra før: vi solgte mye impregnert i fjor, men lite av det nye komposittbordet.",
+        "vanlige_sporsmal": [
+          {
+            "sporsmal": "Hvorfor vil den ikke skrive målgruppen for meg?",
+            "svar": "Fordi en målgruppe den finner på, høres riktig ut og er feil på akkurat de punktene som betyr noe. Den spør hvem dere vil nå og bruker svaret ditt. Vet du ikke, står det under «Må avklares», og det er et viktig funn i seg selv."
+          },
+          {
+            "sporsmal": "Kan jeg gi briefen rett til et byrå?",
+            "svar": "Ja, det er det den er laget for. Et byrå vil uansett spørre om mål, målgruppe, tilbud og budsjett. Har du svart på dem på forhånd, starter de på riktig sted, og du ser lettere om forslaget deres treffer."
+          },
+          {
+            "sporsmal": "Hva om vi ikke har et måltall?",
+            "svar": "Da hjelper den deg å velge hva som skal telles, men den setter ikke tallet. Et måltall den har funnet på, sier ingenting om hva dere trenger for at kampanjen skal være verdt pengene."
+          }
+        ],
+        "slik_ser_resultatet_ut": "    KAMPANJEBRIEF: [arbeidstittel]\n\n    BAKGRUNN\n    [2-3 setninger, med brukerens ord]\n\n    MÅL OG MÅLTALL\n    Folk skal: [handling] · Måltall: [tall eller «ikke avklart»] · Innen: [dato]\n\n    MÅLGRUPPE\n    [bare det brukeren har sagt]\n\n    TILBUDET\n    [det konkrete dere tilbyr, med brukerens ord]\n\n    BUDSKAP (forslag)\n    Hovedbudskap: [...] · Bygger på: [...]\n    Vinkling 2: [...] · Bygger på: [...]\n    Vinkling 3: [...] · Bygger på: [...]\n\n    KANALER (forslag)\n    - [kanal]: [hvorfor, én setning]\n\n    RAMMER\n    Budsjett: [beløp, hva det dekker, mva] · Periode: / Lages av: / Kjøres av: / Godkjennes av:\n\n    SLIK MÅLER DERE\n    [hva som telles, hvor, og når]\n\n    MÅ AVKLARES FØR OPPSTART\n    1. [punkt] · [hvem, hvis kjent]",
+        "det_den_ikke_gjor": "Den lager ikke selve annonsene, tekstene eller bildene. Den lager oppdraget, så den som lager dem vet hva som skal til.\n\nDen finner ikke på hvem målgruppen er eller hva som er bra med tilbudet. Det må komme fra deg. Det du ikke vet ennå, står under «Må avklares».\n\nDen spår ikke resultater og setter ikke priser på annonser. Den sier hvordan dere ser om kampanjen virket, når den er ferdig."
+      },
+      "startprompt": {
+        "claude-cowork": "Vi vil kjøre en kampanje. Her er det jeg har tenkt så langt. Lag en brief.",
+        "copilot-cowork": "Bruk skillen ‹Kampanjebriefen på én side›. Vi vil kjøre en kampanje. Her er det jeg har tenkt så langt. Lag en brief.",
+        "chatgpt-work": "Vi vil kjøre en kampanje. Her er det jeg har tenkt så langt. Lag en brief."
+      },
+      "nedlasting": {
+        "claude-cowork": "claude-cowork/kampanjebrief.zip",
+        "copilot-cowork": "copilot-cowork/kampanjebrief.md",
+        "chatgpt-work": "chatgpt-work/kampanjebrief.md"
       }
     }
   ]
