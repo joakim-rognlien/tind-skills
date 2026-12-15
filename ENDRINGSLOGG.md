@@ -1,9 +1,10 @@
 # Endringslogg
 
-> Dato: 2026-11-17 · Sist endret: 2026-12-09 · Status: løpende · Eier: Tind Studio
+> Dato: 2026-11-17 · Sist endret: 2026-12-15 · Status: løpende · Eier: Tind Studio
 
 | Dato | Endring |
 |---|---|
+| 2026-12-15 | «Kampanjebriefen på én side» publisert på tindstudio.no/skills/kampanjebrief (gratis med e-post) |
 | 2026-12-09 | Ny skill testet og godkjent: «Kampanjebriefen på én side» (`kilder/17-kampanjebrief.md`), publiseres 15.12.2026. Godkjent etter én forbedringsrunde, se `tester/kampanjebrief/2026-12-09_testrapport.md`. «Likviditeten de neste 13 ukene» besto ikke etter to forbedringsrunder (én oppdiktet påstand i runde 3, ellers 12/12, 0 enhetsfeil og dommersnitt 4,75) og går tilbake i køen. Testmaterialet ligger i `tester/likviditet-13-uker/` |
 | 2026-12-02 | To nye skills testet, ingen besto: «Fra avvik til tiltak» og «Prioriter de digitale tiltakene» holdt stand og hadde 0 enhetsfeil og dommersnitt over 4,6, men hadde fortsatt oppdiktede fakta (1-2) etter to forbedringsrunder. Begge går tilbake i køen. Utkast og testmateriale ligger i `tester/avvik-til-tiltak/` og `tester/prioriter-digitale-tiltak/` |
 | 2026-12-01 | «Investeringsforslaget som tåler spørsmål» publisert på tindstudio.no/skills/investeringsforslag (gratis med e-post). Skillsidene viser nå et testkort med dato, antall scenarier og bransjer, dommerscore og lenke til testrapporten, og /skills har fått en seksjon om hvordan vi tester |
